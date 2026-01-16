@@ -1,0 +1,70 @@
+.insights-section {
+  background: #ffffff;
+  padding: 64px 0;
+  height:650px;
+}
+
+.insights-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* RSVP form wrapper */
+.insights-form {
+  margin-bottom: 32px;
+}
+
+/* Text content */
+.insights-content {
+  position: absolute;
+  top:878px;
+  left:100px;
+  width:1,240px;
+  height:226px;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.insights-text {
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 27px;
+  line-height: 39px;
+  color: #111827;
+  font-weight:500px;
+  letter-spacing: 0%;
+}
+
+/* Main bold question */
+.insights-heading {
+  position:absolute;
+  top:1000px;
+  left:369px;
+  height:108px;
+  width:800px; 
+} 
+.Text5{  
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 100%;
+  color: #000000;
+  letter-spacing: 0%;
+  
+}
+
+.Lasttext{
+    font-family: var(--font-satoshi), sans-serif;
+    font-weight: 500px;
+    font-size: 27px;
+    line-height: 39px;
+    letter-spacing: 0%;
+}
+.insights1-text{
+    position: absolute;
+    top:1200px;
+    left:99px;
+    width:1241px;
+    height:78px;
+
+}

@@ -1,0 +1,72 @@
+.agenda-section {
+  background: linear-gradient(180deg, #1ff5ee 0%, #00e5e0 100%);
+  padding: 80px 0;
+}
+
+.agenda-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+/* Section title */
+.agenda-title {
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e40ff;
+  margin-bottom: 48px;
+}
+
+/* Cards layout */
+.agenda-cards {
+  display: flex;
+  gap: 32px;
+}
+
+/* Single card */
+.agenda-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 32px;
+  width: 100%;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Card title */
+.agenda-card-title {
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e40ff;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+/* Speaker line */
+.agenda-speaker {
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+/* Body text */
+.agenda-text {
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .agenda-cards {
+    flex-direction: column;
+  }
+
+  .agenda-container {
+    padding: 0 24px;
+  }
+}

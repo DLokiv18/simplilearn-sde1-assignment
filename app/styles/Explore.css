@@ -1,0 +1,26 @@
+#Main_section_1{
+    background-color: #D2E1FF;
+}
+#Big_text{
+    font-family: var(--font-satoshi), sans-serif;
+    color:#F5AB40;
+    font-weight: 900px;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+.Middle_text{
+    position: absolute;
+    top:1478px;
+    color:#000000;
+    font-weight: 500px;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+#Main_logo{
+    display: flex;
+    align-items: center;
+}

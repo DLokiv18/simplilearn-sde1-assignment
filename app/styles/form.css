@@ -1,0 +1,58 @@
+/* Form wrapper */
+.Main-form {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Email input */
+.inputtype {
+  width: 420px;
+  height: 48px;
+
+  padding: 0 16px;
+  background-color: #ffffff;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 14px;
+  color: #111827;
+
+  outline: none;
+}
+
+/* Placeholder text */
+.inputtype::placeholder {
+  color: #9ca3af;
+}
+
+/* Orange RSVP button */
+.button_type {
+  height: 48px;
+  padding: 0 28px;
+
+  background-color: #f5ab40;
+  color: #ffffff;
+
+  font-family: var(--font-satoshi), sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+
+  font-style: bold;
+  border-radius: 6px;
+  line-height: 100%;
+  letter-spacing: 0%;
+   white-space: nowrap;      /* ✅ MOST IMPORTANT */
+  line-height: 1;           /* ✅ FIXED */
+  display: flex;   
+  align-items: center;    
+
+  cursor: pointer;
+}
+
+/* Hover effect */
+.button_type:hover {
+  background-color: #e89b2c;
+}
